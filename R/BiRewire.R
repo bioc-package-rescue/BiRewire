@@ -21,7 +21,7 @@
 # it could be directed and the two classes
 birewire.bipartite.from.incidence<-function(matrix,directed=FALSE)
 { 
-	return(graph.incidence(matrix,directed))
+	return(graph_from_biadjacency_matrix(as.matrix(matrix), directed = directed))
 }
 ##Pertforms the analysis of a bipartite graph (see the manual for more details)
 ##incidence= the incidence matrix of the graph

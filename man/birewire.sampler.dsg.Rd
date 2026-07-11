@@ -39,6 +39,14 @@ R. Milo, N. Kashtan, S. Itzkovitz, M. E. J. Newman, U. Alon (2003), \emph{On the
 
 }
 
+\examples{
+library(BiRewire)
+data(test_dsg)
+dsg <- birewire.induced.bipartite(test_dsg)
+tmp_dir <- tempdir()
+birewire.sampler.dsg(dsg, K=2, path=tmp_dir, verbose=FALSE)
+}
+
 \keyword{directed graph, rewire, pathway, signaling}
 
 

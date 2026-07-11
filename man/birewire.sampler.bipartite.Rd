@@ -37,4 +37,12 @@ R. Milo, N. Kashtan, S. Itzkovitz, M. E. J. Newman, U. Alon (2003), \emph{On the
 
 }
 
+\examples{
+library(igraph)
+g <- graph.bipartite(rep(0:1, length=10), c(1:10))
+m <- as.matrix(get.incidence(graph=g))
+tmp_dir <- tempdir()
+birewire.sampler.bipartite(m, K=2, path=tmp_dir, verbose=FALSE)
+}
+
 \keyword{bipartite graph, rewire}

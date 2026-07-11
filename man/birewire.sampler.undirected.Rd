@@ -37,4 +37,12 @@ R. Milo, N. Kashtan, S. Itzkovitz, M. E. J. Newman, U. Alon (2003), \emph{On the
 
 }
 
+\examples{
+library(igraph)
+g <- erdos.renyi.game(50, 0.2)
+m <- as.matrix(get.adjacency(graph=g, sparse=FALSE))
+tmp_dir <- tempdir()
+birewire.sampler.undirected(m, K=2, path=tmp_dir, verbose=FALSE)
+}
+
 \keyword{undirected graph, rewire	}
