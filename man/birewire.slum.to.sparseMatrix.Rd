@@ -20,4 +20,9 @@ Maintainer: Andrea Gobbi <gobbi.andrea@mail.com>
 }
 
 
+\examples{
+m <- list(i = c(1, 2), j = c(2, 3), v = c(1, 1), nrow = 3, ncol = 3)
+birewire.slum.to.sparseMatrix(m)
+}
+
 \keyword{slum, Matrix,sparse matrix}
